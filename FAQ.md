@@ -7,6 +7,7 @@ The MIT. See <https://github.com/oxocode/git-work/blob/master/LICENSE>
 ### Is this all of the code?
 
 **Nope!** I'll be updating as time permits. 
+
 _And if you'd like to pull-request a utility that you find useful, please feel free!_
 
 ## Installation Troubleshooting
@@ -39,4 +40,5 @@ Checkout the branch you want to archive, run ```git archive-feature``` and it wi
 ### Will archive-feature delete the branch?
 
 **Yep!** You will be prompted to delete the branch locally _and_ remotely.
+
 _Future: Global configuration file that will allow you to bypass the prompts._
